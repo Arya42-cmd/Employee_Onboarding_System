@@ -1,0 +1,6 @@
+{
+  "name": "TalentOS Enterprise",
+  "description": "Enterprise-grade recruiting operations engine and HR command center with advanced candidate ingestion, interactive pipeline management, and onboarding document vaults.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
